@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_desc">Starts the WiFi Fix automatically after every restart (keeps IPv6 off on Wi-Fi). It does not read anything on screen.</string>
+</resources>
